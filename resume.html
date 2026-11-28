@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resume — Bhavesh Pandey</title>
+  <link rel="stylesheet" href="./Gsap X Webflow_files/gsap-webflow-offbrand.webflow.shared.1d2cc8aa4.min.css">
+  <style>
+    :root {
+      --bg: #ffe9cf;
+      --primary: #270f03;
+      --accent: #ffe600;
+    }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      background-color: var(--bg);
+      color: var(--primary);
+      font-family: 'Work Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 2rem 1rem;
+    }
+    .resume-container {
+      max-width: 820px;
+      width: 100%;
+    }
+    .resume-card {
+      background: #ffffff;
+      border: 3.5px solid #000000;
+      box-shadow: 8px 8px 0px #000000;
+      padding: 2.5rem 3rem;
+      margin-bottom: 1.5rem;
+    }
+    .resume-header {
+      text-align: center;
+      margin-bottom: 2rem;
+    }
+    .badge {
+      display: inline-block;
+      background: #0d0d0d;
+      color: var(--accent);
+      font-weight: 900;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 0.4rem 1.2rem;
+      border: 2px solid #000000;
+      margin-bottom: 1rem;
+      font-size: 0.85rem;
+    }
+    h1 {
+      font-size: clamp(2rem, 5vw, 3.2rem);
+      font-weight: 900;
+      letter-spacing: -0.03em;
+      line-height: 1.05;
+      margin-bottom: 0.5rem;
+      text-transform: uppercase;
+    }
+    .subtitle {
+      font-size: 1rem;
+      color: #555;
+      margin-bottom: 0.25rem;
+    }
+    .contact-info {
+      font-size: 0.9rem;
+      color: #666;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.75rem;
+      margin-top: 0.75rem;
+    }
+    .contact-info a {
+      color: #0A66C2;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .contact-info a:hover {
+      text-decoration: underline;
+    }
+    .section-title {
+      font-size: 1.1rem;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      border-bottom: 3px solid #000;
+      padding-bottom: 0.35rem;
+      margin-bottom: 1rem;
+      margin-top: 1.75rem;
+    }
+    .section-title:first-of-type {
+      margin-top: 0;
+    }
+    .edu-item, .project-item {
+      margin-bottom: 1rem;
+    }
+    .edu-item h3, .project-item h3 {
+      font-size: 0.95rem;
+      font-weight: 800;
+      margin-bottom: 0.15rem;
+    }
+    .edu-item .meta, .project-item .meta {
+      font-size: 0.82rem;
+      color: #777;
+      margin-bottom: 0.3rem;
+    }
+    .skills-grid {
+      display: grid;
+      grid-template-columns: 140px 1fr;
+      gap: 0.4rem 1rem;
+      font-size: 0.88rem;
+      line-height: 1.5;
+    }
+    .skills-grid dt {
+      font-weight: 800;
+      color: var(--primary);
+    }
+    .skills-grid dd {
+      color: #444;
+    }
+    ul.project-bullets {
+      list-style: disc;
+      padding-left: 1.25rem;
+      font-size: 0.88rem;
+      color: #444;
+      line-height: 1.55;
+    }
+    ul.project-bullets li {
+      margin-bottom: 0.3rem;
+    }
+    .cp-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 0.6rem;
+      font-size: 0.88rem;
+    }
+    .cp-card {
+      background: #f8f7f4;
+      border: 2px solid #000;
+      padding: 0.6rem 0.9rem;
+      border-radius: 8px;
+    }
+    .cp-card strong {
+      display: block;
+      margin-bottom: 0.15rem;
+    }
+    .btn-back {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: var(--accent);
+      color: #000000;
+      font-weight: 800;
+      text-decoration: none;
+      padding: 0.8rem 1.8rem;
+      border: 3px solid #000000;
+      box-shadow: 4px 4px 0px #000000;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+      text-transform: uppercase;
+      letter-spacing: 0.02em;
+      font-size: 0.9rem;
+    }
+    .btn-back:hover {
+      transform: translate(-2px, -2px);
+      box-shadow: 6px 6px 0px #000000;
+    }
+    .back-row {
+      text-align: center;
+      margin-top: 0.5rem;
+    }
+    @media (max-width: 600px) {
+      .resume-card { padding: 1.5rem 1.25rem; }
+      .skills-grid { grid-template-columns: 1fr; }
+      .skills-grid dt { margin-top: 0.3rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="resume-container">
+    <div class="resume-card">
+      <div class="resume-header">
+        <div class="badge">Curriculum Vitae</div>
+        <h1>Bhavesh Pandey</h1>
+        <p class="subtitle">B.Tech, Computer Science &amp; Engineering (AI &amp; ML) — Expected 2029</p>
+        <div class="contact-info">
+          <span>Ghaziabad, UP, India</span>
+          <span>•</span>
+          <span>+91 7465968293</span>
+          <span>•</span>
+          <a href="mailto:bhaveshpandey563@gmail.com">bhaveshpandey563@gmail.com</a>
+        </div>
+        <div class="contact-info" style="margin-top: 0.4rem;">
+          <a href="https://github.com/Src-Bhavesh" target="_blank">GitHub</a>
+          <a href="https://linkedin.com/in/bhavesh-pandey" target="_blank">LinkedIn</a>
+          <a href="https://leetcode.com/u/Bhav14" target="_blank">LeetCode</a>
+          <a href="https://codeforces.com/profile/Bhav14" target="_blank">Codeforces</a>
+          <a href="https://codechef.com/users/bhav14" target="_blank">CodeChef</a>
+        </div>
+      </div>
+
+      <div class="section-title">Profile</div>
+      <p style="font-size: 0.9rem; line-height: 1.6; color: #444;">
+        Computer Science (AI &amp; ML) undergraduate seeking a Software Engineer Intern role. Builds full-stack, API-driven applications in JavaScript/TypeScript, Python, and Java, with an emphasis on correctness: input validation, idempotent APIs, automated tests, and clear documentation. 187+ LeetCode problems solved with a CGPA of 8.5+/10.
+      </p>
+
+      <div class="section-title">Education</div>
+      <div class="edu-item">
+        <h3>B.Tech, Computer Science &amp; Engineering (AI &amp; ML)</h3>
+        <div class="meta">Mirai School of Technology, Ghaziabad, Uttar Pradesh &nbsp;|&nbsp; Aug 2025 – Present</div>
+        <div class="meta">CGPA: 8.5+ / 10 &nbsp;|&nbsp; Coursework: DSA, OOP (C++), Discrete Mathematics, Web Development</div>
+      </div>
+      <div class="edu-item">
+        <h3>Higher Secondary (12th) &amp; Secondary (10th), Science (PCM)</h3>
+        <div class="meta">St. Mary's Sr. Sec. School, Bazpur, U.S. Nagar, Uttarakhand</div>
+      </div>
+
+      <div class="section-title">Technical Skills</div>
+      <dl class="skills-grid">
+        <dt>Front-End</dt>
+        <dd>React, Next.js, TypeScript, JavaScript, HTML5, CSS3, Tailwind CSS, Responsive Design</dd>
+        <dt>Back-End</dt>
+        <dd>Node.js, Express.js, FastAPI, REST APIs, MVC Architecture, Error-Handling Middleware</dd>
+        <dt>Databases</dt>
+        <dd>MongoDB (Mongoose), SQL (SQLite, PostgreSQL via Supabase)</dd>
+        <dt>Languages</dt>
+        <dd>C++ (Proficient), Java, Python, JavaScript, TypeScript</dd>
+        <dt>Core CS</dt>
+        <dd>Data Structures &amp; Algorithms, OOP, Time/Space Complexity Analysis</dd>
+        <dt>Tools</dt>
+        <dd>Git, GitHub, VS Code, Docker (basic), Linux CLI, Automated Testing</dd>
+      </dl>
+
+      <div class="section-title">Projects</div>
+      <div class="project-item">
+        <h3>SkyGuard — Weather Station Data-Trust Platform</h3>
+        <div class="meta">Python, FastAPI, React, TypeScript, SQL, C++ &nbsp;|&nbsp; <a href="https://github.com/Src-Bhavesh/SIH" target="_blank">github.com/Src-Bhavesh/SIH</a></div>
+        <ul class="project-bullets">
+          <li>Built end-to-end prototype for the SIH26073 problem brief — detects sensor drift and anomalies in weather-station telemetry</li>
+          <li>FastAPI REST backend with validated single/batch ingestion, idempotent delivery, immutable raw records, duplicate/late-packet detection</li>
+          <li>React + TypeScript dashboard with station maps, historical comparison, CSV export; Isolation Forest &amp; INT8 autoencoder with portable C++ edge module</li>
+          <li>Automated tests across API, persistence, and C++ code; documented limitations and ML tradeoffs</li>
+        </ul>
+      </div>
+      <div class="project-item">
+        <h3>Suraksha OS — Disaster Preparedness Platform</h3>
+        <div class="meta">Next.js, React, TypeScript, Supabase, Tailwind CSS &nbsp;|&nbsp; <a href="https://github.com/Src-Bhavesh/SIH_INTERNAL" target="_blank">github.com/Src-Bhavesh/SIH_INTERNAL</a></div>
+        <ul class="project-bullets">
+          <li>Web platform for institutional crisis readiness with real-time drill simulations, automated safety-score generation, and geo-risk workflows</li>
+        </ul>
+      </div>
+      <div class="project-item">
+        <h3>Person Management CRUD Service</h3>
+        <div class="meta">Node.js, Express.js, MongoDB, Mongoose &nbsp;|&nbsp; <a href="https://github.com/Src-Bhavesh/Project-demo" target="_blank">github.com/Src-Bhavesh/Project-demo</a></div>
+        <ul class="project-bullets">
+          <li>RESTful backend with modular MVC architecture, schema-level validation, error-handling middleware, and persistent MongoDB storage</li>
+        </ul>
+      </div>
+
+      <div class="section-title">Competitive Programming</div>
+      <div class="cp-grid">
+        <div class="cp-card">
+          <strong>LeetCode</strong>
+          187+ problems solved (arrays, trees, graphs, DP)
+        </div>
+        <div class="cp-card">
+          <strong>Codeforces</strong>
+          Rating 941 — regular contest participant
+        </div>
+        <div class="cp-card">
+          <strong>CodeChef</strong>
+          Rating 1228
+        </div>
+      </div>
+
+      <div class="section-title">Collaboration &amp; Activities</div>
+      <ul class="project-bullets">
+        <li>Earned <strong>GitHub Pull Shark</strong> achievement (x2) for merged pull requests</li>
+        <li>Exploring AI/ML and Python data-analysis tooling (NumPy, Pandas, Matplotlib, Seaborn)</li>
+      </ul>
+    </div>
+
+    <div class="back-row">
+      <a href="index.html" class="btn-back">← Back to Portfolio</a>
+    </div>
+  </div>
+</body>
+</html>
